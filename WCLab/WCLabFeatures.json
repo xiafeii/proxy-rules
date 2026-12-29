@@ -1203,18 +1203,6 @@
       ]
     },
     {
-      "id": "clicfg_c2c_sight_take_photo_ask_xiaowei_label",
-      "title": "拍照后「问小微」的调试标签",
-      "category": "wx81_camera",
-      "desc": "开启写入 1。调试标签。日常使用建议保持原状。",
-      "keys": [
-        {
-          "key": "clicfg_c2c_sight_take_photo_ask_xiaowei_label",
-          "value": "1"
-        }
-      ]
-    },
-    {
       "id": "clicfg_c2c_sight_take_photo_fallback_enable",
       "title": "聊天拍摄：拍照异常时改用备用流程",
       "category": "wx81_camera",
